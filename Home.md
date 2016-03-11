@@ -8,4 +8,3 @@ The below pages explain how these routing services can be published to an ArcGIS
 2. [Data Setup](DataSetup)
 3. [Publish Routing Services](PublishRoutingServices)
 4. [Configuring Routing Services with Portal for ArcGIS](ConfiguringRoutingServicesWithPortalForArcGIS)
-

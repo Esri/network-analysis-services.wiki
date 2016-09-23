@@ -16,7 +16,7 @@ The services are published using `Publish Routing Services` geoprocessing tool. 
 
 ##Run Publish Routing Services Tool
 
-- [ ] [Download](../releases/download/v1.1/network-analysis-services-1.1.zip) the routing tools archive which contains tools that are published as routing services as well as tools to publish routing services.
+- [ ] [Download](../releases/download/v1.2/network-analysis-services-1.2.zip) the routing tools archive which contains tools that are published as routing services as well as tools to publish routing services.
 
 - [ ] Unzip the archive to a folder on your publisher machine.
 

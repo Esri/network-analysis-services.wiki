@@ -16,7 +16,9 @@ The services are published using `Publish Routing Services` geoprocessing tool. 
 
 ##Run Publish Routing Services Tool
 
-- [ ] [Download](../releases/download/v1.2/network-analysis-services-1.2.zip) the routing tools archive which contains tools that are published as routing services as well as tools to publish routing services.
+- [ ] Download the routing tools archive which contains tools that are published as routing services as well as tools to publish routing services.
+    - If you are publishing services to ArcGIS for Server 10.4 or 10.4.1, download the [tools](../releases/download/v1.2/network-analysis-services-1.2.zip) that are compatible with 10.4 and 10.4.1.
+    - If you are publishing services to ArcGIS Enterprise 10.5, download the [tools](../releases/download/v2.0/network-analysis-services-2.0.zip) that are compatible with 10.5.
 
 - [ ] Unzip the archive to a folder on your publisher machine.
 

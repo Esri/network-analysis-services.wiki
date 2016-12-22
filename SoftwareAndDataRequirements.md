@@ -7,6 +7,8 @@ In order to publish the routing services you need the following software and dat
 * ArcGIS for Desktop 10.4 or later. ArcGIS for Desktop can have Basic or later license level. A license for Network Analyst Extension is required.
 * ArcGIS for Server 10.4 or later (Windows or Linux) with an existing deployment of ArcGIS Server site. ArcGIS for Server must have Network Analyst Extension license.
 
+> Use the same version of ArcGIS Desktop and ArcGIS for Server. For example, if you are publishing services to ArcGIS Enterprise 10.5, you need to use ArcGIS Desktop 10.5. Similarly, if you are publishing services to ArcGIS for Server 10.4, you need to use ArcGIS for Desktop 10.4
+
 ##Data
 * StreetMap Premium for ArcGIS 2015 Release 1 or later. HERE and TomTom versions are supported.
 

@@ -9,4 +9,4 @@ The below pages explain how these routing services can be published to an ArcGIS
 3. [Publish Routing Services](PublishRoutingServices)
 4. [Configuring Routing Services with Portal for ArcGIS](ConfiguringRoutingServicesWithPortalForArcGIS)
 
-If you are upgrading to ArcGIS Enterprise 10.5, you need to republish the directions and routing services using the same workflow as before. Refer to the [what's new page](WhatsNew10.5) to find out the new features specific to directions and routing services in ArcGIS Enterprise 10.5.
+If you are upgrading to ArcGIS Enterprise 10.5, you need to republish the directions and routing services using the same workflow that is described above. Refer to the [what's new page](WhatsNew10.5) to find out the new features specific to directions and routing services in ArcGIS Enterprise 10.5.

@@ -1,5 +1,7 @@
 # Publish Routing Services
 
+> If you are using ArcGIS Enterprise 10.6 or later, these tools are included as part of [Publishing Routing Services](http://enterprise.arcgis.com/en/server/latest/administer/windows/publishing-routing-services.htm) utility that ships with ArcGIS Server. The tools mentioned on this site should only be used with ArcGIS Enterprise 10.5 and 10.5.1
+
 In this topic
 
 - [Download the Tools](#download-the-tools)

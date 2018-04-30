@@ -1,6 +1,6 @@
 # Directions, Routing, and Logistics Services
 
-> If you are using ArcGIS Enterprise 10.6 or later, these tools are included as part of [Publishing Routing Services](http://enterprise.arcgis.com/en/server/latest/administer/windows/publishing-routing-services.htm) utility that ships with ArcGIS Server. The tools mentioned at this site should only be used with ArcGIS Enterprise 10.5 and 10.5.1
+> If you are using ArcGIS Enterprise 10.6 or later, these tools are included as part of [Publishing Routing Services](http://enterprise.arcgis.com/en/server/latest/administer/windows/publishing-routing-services.htm) utility that ships with ArcGIS Server. The tools mentioned on this site should only be used with ArcGIS Enterprise 10.5 and 10.5.1
 
 Directions, routing, and logistics services can be used to perform route, closest facility, service area, location-allocation, origin destination cost matrix, or vehicle routing problem analyses on transportation networks. The services can be configured with your portal as utility services and can then be used with ArcGIS Desktop applications such as [ArcGIS Pro](http://links.esri.com/arcgis-online-network-analysis-services-arcgispro/) and [ArcMap](http://links.esri.com/arcgis-online-network-analysis-services-arcmap/), or in the Map Viewer to [get directions](http://doc.arcgis.com/en/arcgis-online/get-started/get-directions.htm) or [perform analysis](http://doc.arcgis.com/en/arcgis-online/analyze/perform-analysis.htm).  
 
